@@ -28,7 +28,7 @@ index.html            landing page
 - **Ganti isi teks:** cari komentar `EDIT:` di tiap file HTML.
 - **Tambah foto carousel:** taruh di `/assets/image/dokumentasi/`, lalu ganti isi `<div class="slide-foto"></div>` di `/pages/team.html` dengan `<img src="/assets/image/dokumentasi/dokumentasi-1.webp" alt="..." loading="lazy">`.
 - **Update angka data:** `/pages/tentang.html`, section "Kenapa kami ada". Tahun sumber ada di tiap kartu.
-- **Halaman baru:** salin pola nav + footer dari halaman lain, lalu pasang `//assets/styling/style.css` dan `/assets/js/site.js`.
+- **Halaman baru:** salin pola nav + footer dari halaman lain, lalu pasang `/assets/styling/style.css` dan `/assets/js/site.js`.
 
 ## Yang berubah di rapihin terakhir
 
