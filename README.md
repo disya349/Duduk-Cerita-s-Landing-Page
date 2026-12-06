@@ -13,7 +13,7 @@ index.html            landing page
 /pages/team/dicki.html        profil per orang
 /pages/team/fitri.html
 /pages/team/gibran.html
-assets/
+/assets/
   styling/style.css   semua style (warna & font ada di bagian paling atas)
   js/site.js          semua interaksi (hamburger, tab, kartu buka-tutup, toggle, carousel)
   image/
@@ -26,13 +26,13 @@ assets/
 ## Cara edit yang paling sering
 
 - **Ganti isi teks:** cari komentar `EDIT:` di tiap file HTML.
-- **Tambah foto carousel:** taruh di `assets/image/dokumentasi/`, lalu ganti isi `<div class="slide-foto"></div>` di `/pages/team.html` dengan `<img src="assets/image/dokumentasi/dokumentasi-1.webp" alt="..." loading="lazy">`.
+- **Tambah foto carousel:** taruh di `/assets/image/dokumentasi/`, lalu ganti isi `<div class="slide-foto"></div>` di `/pages/team.html` dengan `<img src="/assets/image/dokumentasi/dokumentasi-1.webp" alt="..." loading="lazy">`.
 - **Update angka data:** `/pages/tentang.html`, section "Kenapa kami ada". Tahun sumber ada di tiap kartu.
-- **Halaman baru:** salin pola nav + footer dari halaman lain, lalu pasang `/assets/styling/style.css` dan `assets/js/site.js`.
+- **Halaman baru:** salin pola nav + footer dari halaman lain, lalu pasang `//assets/styling/style.css` dan `/assets/js/site.js`.
 
 ## Yang berubah di rapihin terakhir
 
-- File dipindah ke `assets/styling/`, `assets/js/`, dan `assets/image/` (dikategorikan logo, badge, tim, dokumentasi).
+- File dipindah ke `/assets/styling/`, `/assets/js/`, dan `/assets/image/` (dikategorikan logo, badge, tim, dokumentasi).
 - Nama gambar dirapikan: `logo-nav.webp` jadi `logo/duduk-cerita-horizontal.webp`, `logo-tumpuk.webp` jadi `logo/duduk-cerita-tumpuk.webp`, `badge-*.webp` jadi `badge/*.webp`, `foto-*.jpg` jadi `tim/*.webp`.
 - Semua gambar dikonversi ke WebP dan diperkecil sesuai ukuran tampilnya (total sekitar 480 KB jadi sekitar 210 KB). File asli tetap aman di folder upload lu.
 - CSS ditulis ulang: variabel `--emas` dan `--radius`, pola kotak bergaris navy digabung, aturan duplikat dan yang nggak terpakai dibuang (audit: 0 class CSS menganggur).
